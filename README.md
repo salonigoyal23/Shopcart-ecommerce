@@ -1,4 +1,4 @@
-<h1>Shopcart</h1>
+<h1>F2K MARKET</h1>
 
 This is a clone of the dribble template given to us.
 
@@ -16,14 +16,6 @@ Shopcart is an e-commerce website which is made by a group of 4 members in a spa
 - Filtering, Sorting.
 - Create, Read, Update, and Delete functionalities.
 - All the pages are responsive.
-
-## Contributors  😇
-
-
-- 👤 [Vipul Girhe]
-- 👤 [Saloni Goyal]
-- 👤 [Indrajeet Gupta]
-- 👤 [Sunny]
 
 
            
